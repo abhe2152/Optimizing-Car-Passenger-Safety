@@ -4,14 +4,13 @@
 #(m3*a3) + (k3*(v3-v2) + (c3*(x3-x2))=0
 #(m4*a4) + (kb*(v4-v3) + (cb*(x4-x3))=0
 
-#m1/bumper zone is the mass of the very front of the car
-#m2/engine zone is the mass of the middle of the car/over the wheel
-#m3/vehicle body zone is the mass farthest into the car
-#m4 is the mass of the passenger
-#the v and a variables correspond to velocity and acceleration of each of the masses
-#the k variables correspond to damping constants
-#the c variables correspond to the string constants/stiffness
+#m1/bumper zone is the mass of the very front of the car [Variable, with a default value]
+#m2/engine zone is the mass of the middle of the car/over the wheel [Variable, with a default value.]
+#m3/vehicle body zone is the mass farthest into the car [Variable, with a default value]
+#m4 is the mass of the passenger [Avg Woman (77.5 kg), Avg Man (90.6kg), Two different constants]
+#the v and a variables correspond to velocity and acceleration of each of the masses [Variables]
+# Initial velocity will be constant. Final velocity is 0. 
+#the k variables correspond to damping constants [Variables]
+#the c variables correspond to the string constants/stiffness [Variables]
 
 #HPC Head Performance Criterion - 
-
-
