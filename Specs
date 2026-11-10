@@ -11,7 +11,7 @@ k3, c3: between m2 to m3 [Sweep k3 = 15.3 - 76, c3 = 2000 - 4050]
 the k variables correspond to damping constants [Variables]
 the c variables correspond to the string constants/stiffness
 Units: SI Units. m = kilograms, v = meter/second, a = meter/second^2, k and c, Newtons/m
-What it Returns: Displacement, HIC/HPC score. 
+What it Returns: Displacement, Acceleration of passenger (a4) HIC/HPC score. 
 
 
 Our project idea is to optimize the safety of a vehicle by analyzing the crumple zone. We'll use the 3-mass model equations to calculate the force and Head Performance Criterion equations (HIC or HPC) to calculate the risk of head injuries at that force and make sure the compartment doesn't collapse. The data we'll use will likely be from a standard vehicle in Boulder, CO for mass, and then running sweeps for optimization. 
