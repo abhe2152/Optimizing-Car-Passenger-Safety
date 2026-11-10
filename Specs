@@ -3,3 +3,9 @@ Units:
 What it Returns:
 
 
+Our project idea is to optimize the safety of a vehicle by analyzing the crumple zone. We'll use the 3-mass model equations to calculate the force and Head Performance Criterion equations (HIC or HPC) to calculate the risk of head injuries at that force and make sure the compartment doesn't collapse. The data we'll use will likely be from a standard vehicle in Boulder, CO for mass, and then running sweeps for optimization. 
+Our core goal is to calculate the best spring and damping constants, and our stretch goal is explaining why cyber trucks suck since they don't have crumple zones. For standards, we'll likely touch on P1-4, S1-4, and A1-4 . However, we don't know if we need any of these four our final grades yet. We would like to complete the project prior to fall break and hopefully only have to complete small tweaks and edge cases.
+Seatbelt: m_person*a_car= -F_spring -F_dampening
+3 mass models:
+
+HPC equation:
