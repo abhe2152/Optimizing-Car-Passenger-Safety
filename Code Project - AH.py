@@ -22,6 +22,6 @@
 #the c variables correspond to the string constants/stiffness [Variables]
 
 #HPC Head Performance Criterion - 
-HPC = (t1-t2)[(1/(t1-t2)(integral(t1 to t2) a4 dt]**2.5
-time steps of 0.001 seconds
+#HPC = (t1-t2)[(1/(t1-t2)(integral(t1 to t2) a4 dt]**2.5
+#time steps of 0.001 seconds
 
