@@ -4,7 +4,8 @@
 #(m3*a3) + (k3*(v3-v2) + (c3*(x3-x2)) + (k4*(v3-v4) + (c4*(x3-x4))=F*u
 #(m4*a4) + (k4*(v4-v3) + (c4*(x4-x3)) + (k5*(v4-v5)) + (c5(x4-x5))=0
 
-# F = m(of the entire vehicle)g
+# F = mf * g
+# mf= vehicle mass imposed on the front suspension
 # u = friction constant we pick of dry ashphalt friction with the front wheel
 
 #m1/bumper zone is the mass of the very front of the car [Variable, with a default value]
