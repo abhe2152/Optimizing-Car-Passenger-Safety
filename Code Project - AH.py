@@ -6,6 +6,11 @@
 
 # F = mf * g
 # mf= vehicle mass imposed on the front suspension
+# assuming m1 = 15kg m2 = 275 kg m3 = 655 kg m4 = 77.5 kg the total mass of the system is 1022.5 kg
+# for this simulation we are assuming that the percentage of the vehciles weight that is supported by the 
+#front suspension is 55%. That means mf = 562.4 kg. Note this is and estimate and would actually depend on the vehicles weight
+#distribution and passenger position.
+
 # u = friction constant we pick of dry ashphalt friction with the front wheel
 
 #m1/bumper zone is the mass of the very front of the car [Variable, with a default value]
