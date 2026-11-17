@@ -110,17 +110,18 @@ c_ranges = [
         [48e3, 72e3],        # c4: +/-20% around the example value
         [24e3, 36e3],        # c5: +/-20% around the example value
     ]
-    k_ranges = [
+k_ranges = [
         [0.52e3, 2.6e3],     # k1 (N s/m)
         [2.36e3, 11.38e3],   # k2
         [15.3e3, 76e3],      # k3
         [0.8e3, 1.2e3],      # k4: +/-20% around the example value
         [0.8e3, 1.2e3],      # k5: +/-20% around the example value
     ]
-    total = int(np.prod([len(values) for values in c_ranges + k_ranges]))
-    all_results = []  # Each row: c1-c5, k1-k5, HPC.
-    print(f"\nSweeping all ten coefficients: {total} combinations")
-    for count, values in enumerate(product(*c_ranges, *k_ranges), start=1):
+total = int(np.prod([len(values) for values in c_ranges + k_ranges]))
+all_results = []  # Each row: c1-c5, k1-k5, HPC.
+print(f"\nSweeping all ten coefficients: {total} combinations")
+
+for count, values in enumerate(product(*c_ranges, *k_ranges), start=1):
         c_trial = values[:5]
         k_trial = values[5:]
         t, x, v, a = solve_fourmass(c_trial, k_trial, m_vec, 20.1168)
@@ -129,8 +130,8 @@ c_ranges = [
         if count % 64 == 0 or count == total:
             print(f"  Completed {count}/{total}", flush=True)
 
-    all_results = np.array(all_results)
-    best = all_results[np.argmin(all_results[:, -1])]
-    print("Lowest HPC proxy in this grid:", best[-1])
-    print("  c1-c5 (N/m):", best[:5])
-    print("  k1-k5 (N s/m):", best[5:10])
+all_results = np.array(all_results)
+best = all_results[np.argmin(all_results[:, -1])]
+print("Lowest HPC proxy in this grid:", best[-1])
+print("  c1-c5 (N/m):", best[:5])
+print("  k1-k5 (N s/m):", best[5:10])
