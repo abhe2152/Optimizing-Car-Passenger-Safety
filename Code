@@ -1,0 +1,22 @@
+import pandas as pd
+import numpy as np
+import math
+import matplotlib.pyplot as plt
+
+m1 = 15
+m2 = 275
+m3 = 655
+m4 = 70
+u = 0.75
+v_0 = 20.1168
+a_0 = 0
+
+mf= (m1+m2+m3+m4)*9.81
+
+
+def 4mass(c1,c2,c3,c4,c5,k1,k2,k3,k4,k5,m1=15,m2=275,m3=655,m4=70,v_0=20.1168,a_0=0,u=0.75):
+  mf= (m1+m2+m3+m4)*9.81
+(m1*a1) + (k1*v1) + (c1*x1) + (k2*(v1-v2)) + (c2(x1-x2)) = 0
+#(m2*a2) + (k2*(v2-v1) + (c2*(x2-x1)) + (k3*(v2-v3) + (c3*(x2-x3)=0
+#(m3*a3) + (k3*(v3-v2) + (c3*(x3-x2)) + (k4*(v3-v4) + (c4*(x3-x4))=F*u
+#(m4*a4) + (k4*(v4-v3) + (c4*(x4-x3)) + (k5*(v4-v5)) + (c5(x4-x5))=0
