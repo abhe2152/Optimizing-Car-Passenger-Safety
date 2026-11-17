@@ -6,20 +6,20 @@
 
 # F = mf * g
 # mf= vehicle mass imposed on the front suspension
-# assuming m1 = 15kg m2 = 275 kg m3 = 655 kg m4 = 77.5 kg the total mass of the system is 1022.5 kg so this will be our mf value
-# 1022.5 kg * 9.81m/s^2 = 10030.725 N
+# assuming m1 = 15kg m2 = 275kg m3 = 655kg m4 = 70kg the total mass of the system is 1015kg so this will be our mf value
+# 1015kg * 9.81m/s^2 = 9,957.15N
 
 
-# u = friction constant we pick of dry ashphalt friction with the front wheel
+# u = 0.75 friction constant we pick of dry ashphalt friction with the front wheel
 
-#m1/bumper zone is the mass of the very front of the car [Variable, with a default value]
-#m2/engine zone is the mass of the middle of the car/over the wheel [Variable, with a default value.]
-#m3/vehicle body zone is the mass farthest into the car [Variable, with a default value]
-#m4 is the mass of the passenger [Avg Woman (77.5 kg), Avg Man (90.6kg), Two different constants]
-#the v and a variables correspond to velocity and acceleration of each of the masses [Variables]
-# Initial velocity will be constant. Final velocity is 0. 
-#the k variables correspond to damping constants [Variables]
-#the c variables correspond to the string constants/stiffness [Variables]
+#m1/bumper zone is the mass of the very front of the car [set value]
+#m2/engine zone is the mass of the middle of the car/over the wheel [set value]
+#m3/vehicle body zone is the mass farthest into the car [set value]
+#m4 is the mass of the passenger [set value of Avg Woman (70kg)]
+#the v and a variables correspond to velocity and acceleration of each of the masses [changes in function]
+#Initial velocity will be constant. Final velocity is 0. [v0 = 20.1168m/s]
+#the k variables correspond to damping constants [Sweep]
+#the c variables correspond to the string constants/stiffness [Sweep]
 
 #HPC Head Performance Criterion - 
 #HPC = (t1-t2)[(1/(t1-t2)(integral(t1 to t2) a4 dt]**2.5
