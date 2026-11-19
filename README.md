@@ -18,3 +18,4 @@ End Goal:
 Finding the range of crumple zone designs that allow a person to theoretically survive the acceleration and crush of the car. This lets us know how a person could be safe but possibly limit the damage to the vehicle too.
 
 
+<img width="1089" height="790" alt="image" src="https://github.com/user-attachments/assets/c7acd80c-0957-46b5-9a0b-f4faefe8a120" />
