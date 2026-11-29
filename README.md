@@ -5,6 +5,7 @@ We explore how different vehicle crumple zone designs impact occupant safety in 
 # Results
 ## Regime Map of Acceptable Ranges
 <img width="1089" height="790" alt="image" src="https://github.com/user-attachments/assets/c7acd80c-0957-46b5-9a0b-f4faefe8a120" />
+
 ## HIC15
 <img width="941" height="690" alt="image" src="https://github.com/user-attachments/assets/720c2299-4cbd-401f-9b71-fd2360268921" />
 
