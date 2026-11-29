@@ -3,7 +3,10 @@
 We explore how different vehicle crumple zone designs impact occupant safety in a head on collision. We looked at front end deformation displacement, passenger head acceleration, and how these variables change when the stiffness and dampers of the crumple zone are adjusted. The ultimate goal is to find the boundaries of the stiffness and damping values of a car for a person to have an acceptable head acceleration and not be crushed by the car.
 
 # Results
+## Regime Map of Acceptable Ranges
 <img width="1089" height="790" alt="image" src="https://github.com/user-attachments/assets/c7acd80c-0957-46b5-9a0b-f4faefe8a120" />
+## HIC15
+<img width="941" height="690" alt="image" src="https://github.com/user-attachments/assets/720c2299-4cbd-401f-9b71-fd2360268921" />
 
 
 ## How the Model Works:
