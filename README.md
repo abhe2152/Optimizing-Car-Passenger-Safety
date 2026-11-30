@@ -22,7 +22,7 @@ The model includes:
   - **Occupant body mass that is connected to the vehicle trhough a seatbelt spring an damper.**
   - **A seperate head mass that roates forward about the neck. The head inertia and neck spring and damper effect how the head responds to the crash.**
 
-We started the vehicle at 55 km/h and simulate the first 0.5 seconds of the collision where the most damage to the car and person would theoretically occur.
+We started the vehicle at 55 km/h and simulate the first 0.5 seconds of the collision where the most damage to the car and person would theoretically occur. The limit we set for the maximum deformation was 0.62 m and the peak head acceleration was 31.5 g.
 
 ## How the Code Works
 First, we set the fixed parameters:
@@ -33,10 +33,7 @@ First, we set the fixed parameters:
 - **Classification: Each simulation result is compared against the deforamtion limit of 0.62m and a head acceleration limit of 31.5 g. Each design is classified as acceptable or exceeding on or both of the limits.**
 - **Regime Map: It plots every simulation as a dot with its color representing its classification. The black lines represent the boundaries of where the deformation and accleration limits are reached.**
 
+# What We Get From the Graph:
+Looking at the graph, we can visually see the balance between absorbing crash energy, limiting deformation, and reducing the occupant acceleration. We can also see that there are a range of stiffness and damper values that fall within this range meaning automotive engineers have room to adjust these variables for cost and other vehicle effectives while still keeping passengers safe.
 
-
-We change k and c of the car’s crumple zone and see how this impacts the other variables. We then measure the success by looking at if the acceleration is below 31.5g and if the displacement is below 0.62m. We also measure the HIC15 to measure the risk of head injury. These may not be standard comparison values but should still demonstrate the situation and risks fairly accurately according to the sources listed.
-
-The regime map has one dot for every simulation and the color shows whether it meets one, two, or none of the design limits. 
-The HIC15 graph was a final check to make sure that in each scenario the HIC15 value was below 700 which is another variable that indicates human survival. All of the tested cases were below this limit which is a good sign for survival of the passenger.
 
