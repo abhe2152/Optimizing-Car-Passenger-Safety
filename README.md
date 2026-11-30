@@ -11,6 +11,14 @@ We explore how different vehicle crumple zone designs impact occupant safety in 
 
 
 ## How the Model Works:
+
+We represent the vehicle and passenger as a lumped-mass spring-damper system where the vehicle and occupant are masses connected by springs and dampers.
+
+The model includes:
+
+  -**ebr**
+
+
 We are representing the vehicle and passenger as masses connected by springs and dampers. There is the vehicle mass (a 2001 Subaru Outback is the model car), the c and k values, the passengers mass, the seatbelt spring and damper, and the head and neck model to see how much the neck can resist the crash motion.
 
 We change k and c of the car’s crumple zone and see how this impacts the other variables. We then measure the success by looking at if the acceleration is below 31.5g and if the displacement is below 0.62m. We also measure the HIC15 to measure the risk of head injury. These may not be standard comparison values but should still demonstrate the situation and risks fairly accurately according to the sources listed.
