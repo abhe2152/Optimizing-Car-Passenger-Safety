@@ -55,6 +55,26 @@ Looking at the graphs, we can tell that the change in the seatbelt stiffness did
 Given this relatively small difference changing components of the seatbelt we will now look at other aspects of a crash that might have a larger impact.
 
 
+# Comparing Crash Speeds
+We are now changing a variable that we know will have a large impact on the number of simulations that pass both parameters, the crash speed. We looked at 35 km/h, 55 km/h (the original speed), 65 km/h, and 62.8 km/h. The final speed was chosen because that was found to be about the speed before there were no longer any acceptable simulations. 
+
+## Results
+
+<img width="989" height="690" alt="image" src="https://github.com/user-attachments/assets/d1f36a26-3b52-4190-b081-defa864b8862" />
+
+<img width="989" height="690" alt="image" src="https://github.com/user-attachments/assets/2f440ae3-d9d1-4459-8db3-5cb061ccad29" />
+
+<img width="989" height="690" alt="image" src="https://github.com/user-attachments/assets/6119f25b-6695-4a3a-93e6-1968161f0f55" />
+
+<img width="989" height="690" alt="image" src="https://github.com/user-attachments/assets/86c9e7cd-8ea2-439c-a039-91ed76364af0" />
+
+
+## Analysis of the Changing Crash Speed:
+
+As expected, increasing the initial crash speed significantly reduces the number of designs that satisfy both the deformation and occupant acceleration limits. At 35 km/h the majority of the tests met both limits and the only limit surpassed was the displacement limit. At a speed above our model's initial speed of 55 km/h such as 65 km/h there are no longer any acceptable simulations. We increased the speed in steps of 1 mile per hour and at 39 mph which is 62.8 km/h only three of the simulations passed the tests. 
+
+It makes sense that there is such a large effect on the limits when we increase speed because the relationship between kinetic energy and velocity. In the KE equation velocity is squared so it makes sense that increasing crash speed substantially increases the energy that now needs to be absorbed upon impact. In all simulations the HIC15 remained below 700 although it did increase as speed increased.
+
 
 
 
