@@ -16,7 +16,7 @@ We represent the vehicle and passenger as a lumped-mass spring-damper system whe
 
 The model includes:
 
-  -**ebr**
+  - **ebr**
 
 
 We are representing the vehicle and passenger as masses connected by springs and dampers. There is the vehicle mass (a 2001 Subaru Outback is the model car), the c and k values, the passengers mass, the seatbelt spring and damper, and the head and neck model to see how much the neck can resist the crash motion.
