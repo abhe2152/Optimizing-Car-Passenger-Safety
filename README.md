@@ -37,3 +37,24 @@ First, we set the fixed parameters:
 Looking at the graph, we can visually see the balance between absorbing crash energy, limiting deformation, and reducing the occupant acceleration. We can also see that there are a range of stiffness and damper values that fall within this range meaning automotive engineers have room to adjust these variables for cost and other vehicle effectives while still keeping passengers safe.
 
 
+# Now We Can Change Other Parameters and See How It Affects the Model
+
+We now investigate how changing the seatbelt stiffness will affect passenger safety while keeping other variables constant. We tested the seatbelt stiffness value (defined by the k value of the seatbelt) at 10,000, 20,000, and 40,000 N/m. The origional seatbelt stiffness in the first graph was 20,000 N/m.
+
+# Results:
+
+<img width="1089" height="790" alt="image" src="https://github.com/user-attachments/assets/20ad44d0-4ec4-4c7a-9c6a-691ac7bb030a" />
+
+<img width="1089" height="790" alt="image" src="https://github.com/user-attachments/assets/6fd12503-4de8-413c-bc99-a85833a48435" />
+
+<img width="1089" height="790" alt="image" src="https://github.com/user-attachments/assets/c1373f25-3c5d-4d49-9d88-11c07caa08cb" />
+
+# What Does It Mean?
+Looking at the graphs, we can tell that the change in the seatbelt stiffness did not have a major effect on any zone of the graph. However, if we pull out some numbers, we can see that increasing seatbelt stiffness slightly decreased the number of acceptable crumple zone designs from 133 to 124 out of 625 scenarios. The average head acceleration increased from 24.27 g to 24.48 g. The deformation remained relatively the same.
+
+Given this relatively small difference changing components of the seatbelt we will now look at other aspects of a crash that might have a larger impact.
+
+
+
+
+
