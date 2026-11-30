@@ -33,7 +33,7 @@ First, we set the fixed parameters:
 - **Classification: Each simulation result is compared against the deforamtion limit of 0.62m and a head acceleration limit of 31.5 g. Each design is classified as acceptable or exceeding on or both of the limits.**
 - **Regime Map: It plots every simulation as a dot with its color representing its classification. The black lines represent the boundaries of where the deformation and accleration limits are reached.**
 
-# What We Get From the Graph:
+# What We Get From the Graphs:
 Looking at the graph, we can visually see the balance between absorbing crash energy, limiting deformation, and reducing the occupant acceleration. We can also see that there are a range of stiffness and damper values that fall within this range meaning automotive engineers have room to adjust these variables for cost and other vehicle effectives while still keeping passengers safe.
 
 
