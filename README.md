@@ -4,6 +4,9 @@ We explore how different vehicle crumple zone designs impact occupant safety in 
 
 # Results
 ## Regime Map of Acceptable Ranges
+
+Our first simulation swept k and c values for the crumple zone with an initial crash speed of 55 km/h. This included 25 different k values ranging from 100,000 to 800,000 N/m and 25 different c values ranging from 0 to 20,000 N/m for a total of 625 simulations. The green dots represent the acceptable simulations decided by the fact the displacement did not exceed 0.62 meters and the head acceleration did not exceed 31.5 g.
+
 <img width="1089" height="790" alt="image" src="https://github.com/user-attachments/assets/5daa797d-f550-477e-b7ae-00fd2a7cd358" />
 
 
