@@ -30,7 +30,7 @@ We started the vehicle at 55 km/h and simulate the first 0.5 seconds of the coll
 ## How the Code Works
 First, we set the fixed parameters:
 - **Fixed parameters: defining the masses of the vechile and passenger, the head properties, the seatbelt and neck properties, initial velocity, and the simulation time settings.**
-- **calculate_hic15: Using the head acceleration over time we can calculate the Head Injury Criterion which checks time intervals up to 15 milliseconds and finds the highest HIC15 value. We are using a value of 700 as a comparision point. A value of 700 is a commonly used HIC15 limit for vehicle safety standards. All tested cases were below this value.**
+- **calculate_hic15: Using the head acceleration over time we can calculate the Head Injury Criterion which checks time intervals up to 15 milliseconds and finds the highest HIC15 value. We are using a value of 700 as a comparision point. A value of 700 is a commonly used HIC15 limit for vehicle safety standards. All tested cases were below this value.** 
 - **simulate_crash: this runs one crash simulation for a given crumple-zone stiffness (k1) and damping coefficient (c1). it calculates the forces, accelerations, velocites, positions, and head rotation throughout the collision. It then finds the maximum deformation, peak head acceleration, HIC15, and maximum head rotation.**
 - **Parameter sweep: The code runs 625 simulations uisng 25 different stifffness values and 25 different damping values. The results from each simulation are collected.**
 - **Classification: Each simulation result is compared against the deforamtion limit of 0.62m and a head acceleration limit of 31.5 g. Each design is classified as acceptable or exceeding on or both of the limits.**
