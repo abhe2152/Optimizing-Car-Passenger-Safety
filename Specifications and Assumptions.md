@@ -20,6 +20,7 @@ Set Parameters:
 - **neck rotational c = 1.5 N*m*s/rad**
 
 deformation limit = 0.62 m
+
 head acceleration limit = 31.5 g
 
 
