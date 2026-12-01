@@ -37,7 +37,7 @@ First, we set the fixed parameters:
 - **Regime Map: It plots every simulation as a dot with its color representing its classification. The black lines represent the boundaries of where the deformation and accleration limits are reached.**
 
 # What We Get From the Graphs:
-Looking at the graph, we can visually see the balance between absorbing crash energy, limiting deformation, and reducing the occupant acceleration. We can also see that there are a range of stiffness and damper values that fall within this range meaning automotive engineers have room to adjust these variables for cost and other vehicle effectives while still keeping passengers safe.
+Looking at the graph, we can visually see the balance between absorbing crash energy, limiting deformation, and reducing the occupant acceleration. We can also see that there are a range of stiffness and damper values that fall within this range meaning automotive engineers have room to adjust these variables for cost and other vehicle considerations while still keeping passengers safe.
 
 
 # Now We Can Change Other Parameters and See How It Affects the Model
