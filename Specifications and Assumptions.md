@@ -25,5 +25,6 @@ head acceleration limit = 31.5 g
 
 ## Assumptions
 -**The crumple zone is represented by one spring that slows down the acceleration of the mass of the passenger and vehicle.**
--**For all of our models there is only one passenger**
--****
+-**For all of our models there is only one passenger.**
+-**It is a head on collision.**
+-**We just look at the first five seconds of the crash to simplify the model and the first five seconds are when most of the damge happens to the person and vechile.**
