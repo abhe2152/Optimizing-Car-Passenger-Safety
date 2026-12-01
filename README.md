@@ -84,8 +84,11 @@ We used python in Colab instead of VS code, so we didn't use commands to run.
 ### Order:
 
 Code
+
 Base Model Sweeping k and c.py
+
 Different Belt Stiffness.py
+
 Different Speed Simulations.py
 
 
