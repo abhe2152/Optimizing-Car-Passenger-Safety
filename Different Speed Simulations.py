@@ -1,7 +1,5 @@
 
-# ==========================================
-# CRASH SPEED COMPARISON (KM/H)
-# ==========================================
+#Crash Speed Comparisons
 
 # Speeds we want to investigate
 speed_values = [35, 55, 65, 62.8]
