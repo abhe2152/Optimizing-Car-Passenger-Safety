@@ -75,6 +75,14 @@ As expected, increasing the initial crash speed significantly reduces the number
 
 It makes sense that there is such a large effect on the limits when we increase speed because the relationship between kinetic energy and velocity. In the KE equation velocity is squared so it makes sense that increasing crash speed substantially increases the energy that now needs to be absorbed upon impact. In all simulations the HIC15 remained below 700 although it did increase as speed increased.
 
+## Running It
+We used python in Colab instead of VS code, so we didn't use commands to run.
 
+### Order:
+
+Code
+Base Model Sweeping k and c.py
+Different Belt Stiffness.py
+Different Speed Simulations.py
 
 
