@@ -1,17 +1,11 @@
 
-# ==========================================
-# DIFFERENT SPEED SIMULATIONS
-# ==========================================
 
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 
 
-# ==========================================
-# MODEL PARAMETERS
-# ==========================================
-
+#parameters
 g = 9.81
 
 vec_mass = 1550
